@@ -1,6 +1,6 @@
 # Zest
 
-Evals and data for taste, smell, and molecular AI.
+Evals, data, and environments for how molecules taste, smell, and behave.
 
 [![ZestBench](https://raw.githubusercontent.com/zest-research/.github/main/profile/zestbench_headline_chart.png)](https://github.com/zest-research/zestbench)
 
